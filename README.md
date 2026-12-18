@@ -1,4 +1,10 @@
 # Build an ML Pipeline for Short-Term Rental Prices in NYC
+
+## Project links
+
+- Weights & Biases project (public): https://forge.coreweave.com/wandb/nikolashufft-western-governors-university/nyc_airbnb
+- GitHub repository: https://github.com/NikolasHufft/Project-Build-an-ML-Pipeline-Starter
+
 You are working for a property management company renting rooms and properties for short periods of 
 time on various rental platforms. You need to estimate the typical price for a given property based 
 on the price of similar properties. Your company receives new data in bulk every week. The model needs 
